@@ -23,6 +23,7 @@ suggestion must be justified against that budget. When in doubt: simpler and che
 | prince     | ~/Learning/Prince           | ≤2 users/d   | prince.example.com      | 3004 |
 | webpulse   | ~/Learning/WebPulse         | ≤5 users/d   | webpulse.example.com    | 3005 |
 | dashboard  | (this repo /dashboard)      | just me      | ops.example.com         | 3000 |
+| saffron | ~/Learning/mess | restaurant POS | pos.dilax.site | 3008 |
 
 Replace `example.com` with the real domains once known. Ports are internal only — Caddy is the
 only thing exposed (80/443).

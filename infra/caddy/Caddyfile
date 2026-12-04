@@ -25,7 +25,7 @@ lankanews.click, www.lankanews.click {
 	reverse_proxy lanka-news:3001
 }
 
-lankanews.dilax.space {
+lankanews.dilax.site {
 	import common
 	reverse_proxy lanka-news:3001
 }
@@ -35,22 +35,22 @@ invitebloom.online, www.invitebloom.online {
 	reverse_proxy invitation:3002
 }
 
-invite.dilax.space {
+invite.dilax.site {
 	import common
 	reverse_proxy invitation:3002
 }
 
-pms.dilax.space {
+pms.dilax.site {
 	import common
 	reverse_proxy pms:3003
 }
 
-prince.dilax.space {
+prince.dilax.site {
 	import common
 	reverse_proxy prince:3004
 }
 
-webpulse.dilax.space {
+webpulse.dilax.site {
 	import common
 	reverse_proxy webpulse:3005
 }
@@ -58,28 +58,28 @@ webpulse.dilax.space {
 # Management dashboard — no IP lock for now, protected by login only.
 # Add: @notme not remote_ip YOUR_HOME_IP/32 + respond @notme "Forbidden" 403
 # once you know your static home IP.
-timebox.dilax.space {
+timebox.dilax.site {
 	import common
 	reverse_proxy timebox:3006
 }
 
-dilax.space, www.dilax.space {
+dilax.site, www.dilax.site {
 	import common
 	reverse_proxy portfolio:3007
 }
 
-raone.dilax.space {
+raone.dilax.site {
 	import common
 	rewrite /privacy-policy /policies/raone-privacy-policy
 	reverse_proxy dashboard:3000
 }
 
-ops.dilax.space {
+ops.dilax.site {
 	import common
 	reverse_proxy dashboard:3000
 }
 
-jarvis.dilax.space {
+jarvis.dilax.site {
 	import common
 	header {
 		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
@@ -87,4 +87,9 @@ jarvis.dilax.space {
 		Referrer-Policy "no-referrer"
 	}
 	reverse_proxy jarvis:8080
+}
+
+pos.dilax.site {
+    import common
+    reverse_proxy saffron:3008
 }
